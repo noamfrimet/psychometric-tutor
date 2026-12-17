@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 190" width="200" height="190" role="img" aria-label="רובוט חמוד מנופף לשלום">
+  <style>
+    .arm{transform-origin:146px 124px;animation:w 2.4s ease-in-out infinite}
+    @keyframes w{0%,50%,100%{transform:rotate(0)}12%,37%{transform:rotate(16deg)}25%{transform:rotate(-10deg)}}
+    @media (prefers-reduced-motion:reduce){.arm{animation:none}}
+  </style>
+  <g stroke="#2F4B7C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M100 34V18" fill="none"/>
+    <circle cx="100" cy="13" r="7" fill="#FFC145"/>
+    <rect x="38" y="56" width="12" height="26" rx="5" fill="#FFC145"/>
+    <rect x="150" y="56" width="12" height="26" rx="5" fill="#FFC145"/>
+    <path d="M56 124C42 130 38 142 40 154" fill="none" stroke-width="12"/>
+    <path d="M56 124C42 130 38 142 40 154" fill="none" stroke="#7DB3F2" stroke-width="5"/>
+    <g class="arm">
+      <path d="M146 124C162 120 170 108 172 94" fill="none" stroke-width="12"/>
+      <path d="M146 124C162 120 170 108 172 94" fill="none" stroke="#7DB3F2" stroke-width="5"/>
+      <circle cx="173" cy="86" r="10" fill="#FFC145"/>
+    </g>
+    <circle cx="40" cy="158" r="9" fill="#FFC145"/>
+    <rect x="72" y="162" width="20" height="18" rx="6" fill="#7DB3F2"/>
+    <rect x="108" y="162" width="20" height="18" rx="6" fill="#7DB3F2"/>
+    <rect x="58" y="110" width="84" height="56" rx="16" fill="#7DB3F2"/>
+    <rect x="48" y="34" width="104" height="72" rx="22" fill="#A9CEF9"/>
+    <rect x="60" y="46" width="80" height="48" rx="15" fill="#22365C"/>
+  </g>
+  <circle cx="82" cy="66" r="7" fill="#fff"/>
+  <circle cx="118" cy="66" r="7" fill="#fff"/>
+  <path d="M88 79Q100 89 112 79" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <g transform="translate(100 139)" fill="#fff" stroke="#2F4B7C" stroke-width="3" stroke-linejoin="round">
+    <path d="M0-9C-7-14-15-14-21-12V11C-15 9-7 9 0 14C7 9 15 9 21 11V-12C15-14 7-14 0-9Z"/>
+    <path d="M0-9V14"/>
+  </g>
+</svg>
